@@ -1,0 +1,36 @@
+name: offline_first_contact
+description: A Flutter offline-first contact app with Firebase sync
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase dependencies
+  firebase_core: ^2.24.2
+  cloud_firestore: ^4.14.0
+
+  # SQLite for local storage
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # Connectivity check
+  connectivity_plus: ^5.0.2
+
+  # HTTP for API calls
+  http: ^1.6.0
+
+  # Shared preferences for storing app settings
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
